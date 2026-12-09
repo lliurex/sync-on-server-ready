@@ -1,3 +1,9 @@
+sync-on-server-ready (0.4) jammy; urgency=medium
+
+  * Add hooks for natfree
+
+ -- Raul Rodrigo Segura <raurodse@gmail.com>  Wed, 09 Dec 2026 17:33:33 +0100
+
 sync-on-server-ready (0.3.7) jammy; urgency=medium
 
   * Remove old systemd service 
