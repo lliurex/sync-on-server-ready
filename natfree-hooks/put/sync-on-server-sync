@@ -1,0 +1,2 @@
+#!/bin/sh
+systemctl restart pre-sync-on-server-sync.service || true
